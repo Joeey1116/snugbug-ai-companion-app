@@ -33,7 +33,7 @@
  *      main target depend on the clip, so `xcodebuild archive` of the main
  *      scheme builds the clip and embeds it at AppClips/ inside the .app.
  *   4. Sets the Release PROVISIONING_PROFILE_SPECIFIER per target in the
- *      project (main -> "SnugBug App", clip -> "SnugBug App Clip"). This
+ *      project (main -> "SnugBug - AI Companion", clip -> "SnugBug - AI Companion App Clip"). This
  *      MUST be per-target in the project: the workflow used to pass
  *      PROVISIONING_PROFILE_SPECIFIER on the xcodebuild command line, which
  *      would force the clip onto the main app's profile and fail signing.
@@ -42,7 +42,7 @@
  *      certificate identity).
  *
  * PORTAL PREREQUISITE (Joey): the clip App ID already exists, but the
- * provisioning profile "SnugBug App Clip" (App Store distribution, for the
+ * provisioning profile "SnugBug - AI Companion App Clip" (App Store distribution, for the
  * clip App ID above, including the Nov 6 Apple Distribution certificate)
  * must exist in the Developer portal before the archive will sign. The
  * workflow uses -allowProvisioningUpdates, so once the profile exists the
@@ -78,8 +78,8 @@ const path = require('path');
 
 const CLIP_TARGET_NAME = 'SnugbugClip';
 const CLIP_BUNDLE_ID = 'com.beatrackfaminc.snugbug.SnugBug';
-const CLIP_PROFILE_NAME = 'SnugBug App Clip';
-const MAIN_PROFILE_NAME = 'SnugBug App';
+const CLIP_PROFILE_NAME = 'SnugBug - AI Companion App Clip';
+const MAIN_PROFILE_NAME = 'SnugBug - AI Companion';
 const MAIN_TARGET_DIR = 'Snugbug';
 
 /** Contents.json for the clip's own AppIcon set: a single 1024x1024 icon,
