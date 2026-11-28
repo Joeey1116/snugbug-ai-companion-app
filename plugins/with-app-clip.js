@@ -59,12 +59,11 @@
  * Remaining step after a fresh build ships these entitlements: create the
  * App Clip Experience in App Store Connect under the parent app.
  *
- * OPEN ITEM: the clip's "Get the full app" overlay needs the Snugbug App
- * Store ID (plugins/app-clip/ContentView.swift, `appStoreID`) — it is a
- * clearly-marked TODO there. There is no ASC app record for
- * com.beatrackfaminc.snugbug yet, so no ID exists to fill in; the
- * TestFlight upload fails until Joey creates the record. Fill the ID in
- * when the record exists — do NOT guess one.
+ * RESOLVED (Nov 10, 2026): the clip's "Get the full app" overlay uses
+ * the Snugbug App Store ID 6831869577 (plugins/app-clip/ContentView.swift,
+ * `appStoreID`) — the ASC app record for com.beatrackfaminc.snugbug
+ * exists and was verified in App Store Connect on Nov 10, 2026
+ * (commit 6a1b5ca). Do NOT change the ID unless the ASC record changes.
  *
  * SIZE: App Clips must be under 15 MB thinned. The first (React Native)
  * clip was 40 MB and Apple rejected it (ITMS-90865, Nov 10 2026). This
