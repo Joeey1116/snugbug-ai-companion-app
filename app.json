@@ -12,7 +12,7 @@
       "permissions": [
         "RECORD_AUDIO"
       ],
-      "versionCode": 1001
+      "versionCode": 2000
     },
     "extra": {
       "eas": {
@@ -21,7 +21,7 @@
     },
     "icon": "./assets/icon.png",
     "ios": {
-      "buildNumber": "1001",
+      "buildNumber": "2000",
       "bundleIdentifier": "com.beatrackfaminc.snugbug",
       "deploymentTarget": "16.4",
       "infoPlist": {
@@ -97,7 +97,7 @@
     "scheme": "snugbug",
     "slug": "snugbug-ai-app",
     "userInterfaceStyle": "dark",
-    "version": "1.0.0",
+    "version": "2.0.0",
     "web": {
       "bundler": "metro",
       "favicon": "./assets/favicon.png"
