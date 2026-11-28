@@ -12,7 +12,7 @@
       "permissions": [
         "RECORD_AUDIO"
       ],
-      "versionCode": 1000
+      "versionCode": 1001
     },
     "extra": {
       "eas": {
@@ -21,7 +21,7 @@
     },
     "icon": "./assets/icon.png",
     "ios": {
-      "buildNumber": "1000",
+      "buildNumber": "1001",
       "bundleIdentifier": "com.beatrackfaminc.snugbug",
       "deploymentTarget": "16.4",
       "infoPlist": {
