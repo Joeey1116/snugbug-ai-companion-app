@@ -85,7 +85,16 @@ jobs:
           cache: npm
 
       - name: Install JS dependencies
-        run: npm ci
+        # --legacy-peer-deps: react-native-macos@0.83.0 lives in the
+        # SHARED package.json and declares a peer on react-native@0.83.10
+        # while the app runs react-native@0.86, so a strict npm ci dies
+        # with ERESOLVE before anything installs — on iOS and Android
+        # too, not just macOS. The flag only skips peer enforcement:
+        # the lockfile pins every version, so the installed tree is
+        # identical with or without it. Keep this flag in sync across
+        # ios-build.yml / android-build.yml / macos-build.yml for as
+        # long as react-native-macos is a project dependency.
+        run: npm ci --legacy-peer-deps
         env:
           EXPO_NO_TELEMETRY: '1'
 

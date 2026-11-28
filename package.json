@@ -31,7 +31,10 @@
     "react-native-web": "^0.21.4"
   },
   "devDependencies": {
+    "@react-native-community/cli": "^20.2.0",
+    "@react-native/metro-config": "^0.86.3",
     "@types/react": "~19.2.0",
+    "react-native-macos": "^0.83.0",
     "typescript": "~6.0.3"
   },
   "main": "expo-router/entry",
@@ -41,7 +44,8 @@
     "android": "expo run:android",
     "ios": "expo run:ios",
     "start": "expo start",
-    "web": "expo start --web"
+    "web": "expo start --web",
+    "run:macos": "react-native run-macos"
   },
   "version": "1.0.0"
 }
