@@ -4,7 +4,6 @@ import { router } from 'expo-router';
 import { Screen } from '../components/Screen';
 import { GlassCard } from '../components/GlassCard';
 import { SnugbugAvatar } from '../components/SnugbugAvatar';
-import { maybeRequestTracking } from '../lib/tracking';
 
 /**
  * Consent-first onboarding (Motivation pattern): the user meets
@@ -87,20 +86,14 @@ export default function Onboarding() {
           </View>
           <TouchableOpacity
             style={styles.primary}
-            onPress={async () => {
-              await maybeRequestTracking();
-              router.push('/sign-up');
-            }}
+            onPress={() => router.push('/sign-up')}
             activeOpacity={0.8}
           >
             <Text style={styles.primaryText}>CREATE MY ACCOUNT</Text>
           </TouchableOpacity>
           <TouchableOpacity
             style={styles.secondary}
-            onPress={async () => {
-              await maybeRequestTracking();
-              router.push('/sign-in');
-            }}
+            onPress={() => router.push('/sign-in')}
             activeOpacity={0.8}
           >
             <Text style={styles.secondaryText}>I have an account</Text>
